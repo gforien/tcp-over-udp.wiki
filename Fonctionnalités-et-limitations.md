@@ -4,7 +4,7 @@
 |-----------------|------------------------|
 | Communication UDP | ✅ |
 | Transfert de fichier | ✅ |
-| Fenêtre à taille variable | ❌ |
+| Fenêtre à taille variable | :hourglass_flowing_sand:  |
 | Vérification des ACK et numéros de séquence | ✅ |
 | Slow start | ❌ |
 | Congestion avoidance | ❌ |
@@ -24,3 +24,12 @@ Pour avoir des appels non-bloquants à recvfrom(), on peut :
 - utiliser select()
 - ajouter une option O_NONBLOCKING à la socket
 - ajouter une option SO_RVCTIMEO à la socket
+
+
+En tant que serveur on peut détecter 2 types d'erreurs :
+- après avoir envoyé le paquet n°3 on ne reçoit pas ACK_3
+- après avoir envoyé les paquets 1-5 on reçoit ACK_2, ACK_2, ACK_2
+
+Le client acquitte toujours le dernier paquet reçu.
+
+Fast-retransmit = on attend d'avoir reçu trois ACK en retard pour ré-émettre le paquet 3.
