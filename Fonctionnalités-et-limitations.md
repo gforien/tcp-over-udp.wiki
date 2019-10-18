@@ -32,4 +32,7 @@ En tant que serveur on peut détecter 2 types d'erreurs :
 
 Le client acquitte toujours le dernier paquet reçu.
 
+La taille maximale d'un paquet sera donnée par le MTU qui circule sur la couche 1 ($ ifconfig)
+Pour avoir de bonnes performances il faudra mettre une taille inférieure au MTU en prenant en compte les encapsulations. 
+
 Fast-retransmit = on attend d'avoir reçu trois ACK en retard pour ré-émettre le paquet 3.
