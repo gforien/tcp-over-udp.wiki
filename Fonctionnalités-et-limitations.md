@@ -2,11 +2,13 @@
 
 | Fonctionnalités | Etat |
 |-----------------|------------------------|
-| Contraintes projets (makefile, 3 serveurs, fichier quelconque) | ⏳ |
-| Communication UDP | ⏳ |
-| Transfert de fichier | ⏳ |
-| Fenêtre à taille variable | ⏳  |
-| Vérification des ACK et numéros de séquence | ⏳ |
+| Contraintes du projet (avoir un makefile, 3 scénarios, transmettre un fichier quelconque) | ⏳ |
+| Communication UDP sur différents ports | ❌ |
+| Gestion multi-clients | ❌ |
+| Messages SYN, SYNACK, ACK, FIN| ❌ |
+| Transfert de fichier | ❌ |
+| Fenêtre à taille variable | ❌  |
+| Vérification des ACK et numéros de séquence | ❌ |
 | Slow start | ❌ |
 | Congestion avoidance | ❌ |
 | Fast retransmit | ❌ |
