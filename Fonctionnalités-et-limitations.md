@@ -14,7 +14,9 @@
 | Fast retransmit | ❌ |
 | Fast recovery | ❌ |
 | Selective acknowledgments | ❌ |
-
+##
+⚠️ est-ce que les deux clients simultanés voudront accéder au même fichier ?
+⚠️ quelle taille de fichier doit être supportée ?
 ##
 Header TCP
 Chaque ligne de l'en-tête contient 4 octets, l'en-tête complet fait 20 octets
