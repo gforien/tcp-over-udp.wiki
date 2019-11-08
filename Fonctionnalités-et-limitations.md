@@ -8,13 +8,16 @@
 | Messages SYN, SYNACK, ACK, FIN| ✅ |
 | Transfert de fichier | ✅ |
 | Messages de log bien clairs | ✅ |
+| Vérification des ACK et numéros de séquence | ✅ |
 | Fenêtre à taille variable | ❌  |
-| Vérification des ACK et numéros de séquence | ⏳ |
+| Gérer le multithread avec un ThreadPool | ⏳ |
+| Gérer les paquets perdus | ⏳ |
 | Slow start | ❌ |
 | Congestion avoidance | ❌ |
 | Fast retransmit | ❌ |
 | Fast recovery | ❌ |
 | Selective acknowledgments | ❌ |
+
 ##
 ⚠️ est-ce que les deux clients simultanés voudront accéder au même fichier ?
 ⚠️ quelle taille de fichier doit être supportée ?
