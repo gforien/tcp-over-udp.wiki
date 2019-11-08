@@ -9,14 +9,15 @@
 | Transfert de fichier | ✅ |
 | Messages de log bien clairs | ✅ |
 | Vérification des ACK et numéros de séquence | ✅ |
-| Fenêtre à taille variable | ❌  |
-| Gérer le multithread avec un ThreadPool | ⏳ |
+| Fenêtre à taille variable | ⏳  |
+| Gérer le multithread avec un ThreadPool | ✅ |
 | Gérer les paquets perdus | ⏳ |
 | Slow start | ❌ |
 | Congestion avoidance | ❌ |
 | Fast retransmit | ❌ |
 | Fast recovery | ❌ |
 | Selective acknowledgments | ❌ |
+| Limiter les pertes de performances (new String / new byte[] à répétition)| ❌ |
 
 ##
 ⚠️ est-ce que les deux clients simultanés voudront accéder au même fichier ?
