@@ -9,9 +9,9 @@
 | Transfert de fichier | ✅ |
 | Messages de log bien clairs | ✅ |
 | Vérification des ACK et numéros de séquence | ✅ |
-| Fenêtre à taille variable | ⏳  |
+| Fenêtre à taille variable | ✅ |
 | Gérer le multithread avec un ThreadPool | ✅ |
-| Gérer les paquets perdus | ⏳ |
+| Gérer les paquets droppés (ACK redondant) | ⏳ |
 | Slow start | ❌ |
 | Congestion avoidance | ❌ |
 | Fast retransmit | ❌ |
