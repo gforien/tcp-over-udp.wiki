@@ -12,15 +12,16 @@
 | Fenêtre à taille variable | ✅ |
 | Gérer le multithread avec un ThreadPool | ✅ |
 | Gérer les paquets droppés (ACK redondant) | ⏳ |
-| Slow start | ❌ |
+| Slow start | ✅ |
 | Congestion avoidance | ❌ |
 | Fast retransmit | ❌ |
 | Fast recovery | ❌ |
 | Selective acknowledgments | ❌ |
+| Exporter des données pour tracer des courbes avec gnuplot| ❌ |
 | Limiter les pertes de performances (new String / new byte[] à répétition)| ❌ |
 
 ##
-⚠️ est-ce que les deux clients simultanés voudront accéder au même fichier ?
+⚠️ est-ce que deux clients simultanés peuvent accéder au même fichier ?
 ⚠️ quelle taille de fichier doit être supportée ?
 ##
 Header TCP
