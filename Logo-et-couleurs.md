@@ -1,5 +1,3 @@
-# Identité graphique
-
 |||
 |-|-|
 | Logo (fond beige) | https://logomakr.com/2CVaij|
