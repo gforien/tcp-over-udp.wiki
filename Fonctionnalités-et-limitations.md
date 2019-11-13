@@ -12,6 +12,7 @@
 | Fenêtre à taille variable | ✅ |
 | Gérer le multithread avec un ThreadPool | ✅ |
 | Gérer les paquets droppés (ACK redondant) | ⏳ |
+| Gérer les ACK reçus pas dans l'ordre | ⏳ |
 | Slow start | ✅ |
 | Congestion avoidance | ❌ |
 | Fast retransmit | ❌ |
