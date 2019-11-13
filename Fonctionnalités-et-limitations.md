@@ -1,5 +1,3 @@
-## Fonctionnalités du projet actuel
-
 | Fonctionnalités | Etat |
 |-----------------|------------------------|
 | Contraintes du projet (avoir un makefile, 3 scénarios, transmettre un fichier quelconque) | ✅ |
@@ -22,9 +20,9 @@
 | Exporter des données pour tracer des courbes avec gnuplot| ❌ |
 | Limiter les pertes de performances (new String / new byte[] à répétition)| ❌ |
 
-##
-⚠️ est-ce que deux clients simultanés peuvent accéder au même fichier ?
-⚠️ quelle taille de fichier doit être supportée ?
+## Limites du projet
+- est-ce que deux clients peuvent accéder au même fichier simultanément ?
+- quelle taille maximale de fichier est supportée ?
 ##
 Header TCP
 Chaque ligne de l'en-tête contient 4 octets, l'en-tête complet fait 20 octets
@@ -34,7 +32,7 @@ Chaque ligne de l'en-tête contient 4 octets, l'en-tête complet fait 20 octets
 - data offset (4 bits) + reserved (3 bits) + control flags (9 bits) + taille de la fenêtre (2 octets)
 - checksum (2 octets) + pointeur urgent (2 octets)
 ##
-Pour avoir des appels non-bloquants à recvfrom(), on peut :
+En C, pour avoir des appels non-bloquants à recvfrom(), on peut :
 - utiliser select()
 - ajouter une option O_NONBLOCKING à la socket
 - ajouter une option SO_RVCTIMEO à la socket
