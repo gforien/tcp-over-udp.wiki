@@ -11,13 +11,14 @@
 | Vérification des ACK et numéros de séquence | ✅ |
 | Fenêtre à taille variable | ✅ |
 | Gérer le multithread avec un ThreadPool | ✅ |
-| Gérer les paquets droppés (ACK redondant) | ⏳ |
-| Gérer les ACK reçus pas dans l'ordre | ⏳ |
+| Gérer les paquets droppés (ACK redondant) | ✅ |
+| Gérer les ACK reçus pas dans l'ordre | ✅ |
 | Slow start | ✅ |
 | Congestion avoidance | ❌ |
 | Fast retransmit | ❌ |
 | Fast recovery | ❌ |
 | Selective acknowledgments | ❌ |
+| Automatisation des tests | ⏳ |
 | Exporter des données pour tracer des courbes avec gnuplot| ❌ |
 | Limiter les pertes de performances (new String / new byte[] à répétition)| ❌ |
 
