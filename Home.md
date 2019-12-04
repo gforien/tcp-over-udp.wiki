@@ -8,3 +8,7 @@ Point d'avancement (1-déc) :
 - implémenter fast retransmit / selective ackowledgements pourrait changer pas mal de choses
 - ça serait stylé de faire une analyse des paramètres avec score et faire varier les scénarios
 - tester le script sur les machines de TC parce que hostname et pgrep ne marchent pas du tout
+
+Mesures du débit (4-déc) :
+-On fait varier cwnd : n'influe pas beaucoup le débit
+Mais avec une petite fenêtre, on a un débit plus constant sur les différentes tentatives.
