@@ -12,3 +12,11 @@ Point d'avancement (1-déc) :
 Mesures du débit (4-déc) :
 -On fait varier cwnd : n'influe pas beaucoup le débit
 Mais avec une petite fenêtre, on a un débit plus constant sur les différentes tentatives.
+Test indépendants : meilleures perf pour
+bufferSize=1200
+timeout=4
+cwnd=39
+maxAckDuplique=3
+
+debit max = 258 Mb/s
+debit moyen = 207 Mb/s
